@@ -1,13 +1,15 @@
 # USBカメラをRaspberryPiに繋いで画像取得
 
-Linux【lsusb】USBデバイスを表示する
+Raspberry Pi に SSH でログインし、WebCamの接続を確認して撮ってみます。
+
+USBデバイスとしてWebCamが接続されているか確認表示する。
 
 ```
 >lsusb
 Bus 001 Device 004: ID 058f:5608 Alcor Micro Corp.
 ```
 
-写真を撮ってみます。
+次に、写真を撮ってみます。
 
 ```
 >cd
@@ -15,9 +17,10 @@ Bus 001 Device 004: ID 058f:5608 Alcor Micro Corp.
 >ls -al
 ```
 
-MacやWindowsのターミナルコマンドでRaspberry Pi からファイルを取得してパソコンで見てみます。もしくはSFTPでダウンロードしても良いです。
+撮った写真を確認してみましょう。
+以下ターミナルコマンドで Mac や Windows のRaspberry Pi からファイルを取得してパソコンで見てみます。
+もしくはSFTPでダウンロードしても良いです。
 
 ```
 scp pi@192.168.2.18:~/tmp.jpg .  ## PCで確認
 ```
-

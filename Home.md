@@ -12,21 +12,23 @@ Welcome to the ikinari-ai wiki!
 
 ５：[USBカメラをRaspberryPiに繋いで画像取得](Webcam)
 
-６：[ボタン長押しでシャットダウン](Shutdown)
+６：[Wi-Fi設定](Wifi)
 
-７：[取得画像をリサイズして保存](Resize)
+７：[ボタン長押しでシャットダウン](Shutdown)
 
-８：[リサイズ画像の画像分類をTensorFlowで実行](Tensorflow)
+８：[取得画像をリサイズして保存](Resize)
 
-９：[画像分類の結果をテキストで出力し、テキストを音声に変換再生](Espeak)
+９：[リサイズ画像の画像分類をTensorFlowで実行](Tensorflow)
 
-１０：[ストックした画像と分類結果をブラウザで確認](Flask)
+１０：[画像分類の結果をテキストで出力し、テキストを音声に変換再生](Espeak)
 
-１１：[一連の動きをCRON化して毎分実行](Crontab)
+１１：[ストックした画像と分類結果をブラウザで確認](Flask)
 
-１２：[画像分類](Keras)
+１２：[一連の動きをCRON化して毎分実行](Crontab)
 
-１３：[ロボット自動運転のチューニング](Smartcar)
+１３：[画像分類](Keras)
 
-１４：[今後のビジョン](Vision)
+１４：[ロボット自動運転のチューニング](Smartcar)
+
+１５：[今後のビジョン](Vision)
 

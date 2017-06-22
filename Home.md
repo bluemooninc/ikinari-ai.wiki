@@ -1,6 +1,6 @@
 Welcome to the ikinari-ai wiki!
 
-０：[QA](Qa.md)
+０：[QA](Qa)
 
 １：[RaspberryPiとノートPCをローカル接続](Raspi2pc)
 

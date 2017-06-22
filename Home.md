@@ -6,28 +6,27 @@ Welcome to the ikinari-ai wiki!
 
 ２：[ArduinoIDEをインストールしてノートPCと接続](Arduino2pc)
 
-３：i2c通信でHello World
+３：[i2c通信でHello World](I2c)
 
-４：RaspberryPiのコマンドをArduinoで受け取ってモータを駆動させる
+４：[RaspberryPiのコマンドをArduinoで受け取ってモータを駆動させる](Motor)
 
-５：USBカメラをRaspberryPiに繋いで画像取得
+５：[USBカメラをRaspberryPiに繋いで画像取得](Webcam)
 
-６：ボタン長押しでシャットダウン
+６：[ボタン長押しでシャットダウン](Shutdown)
 
-７：取得画像をリサイズして保存
+７：[取得画像をリサイズして保存](Resize)
 
-８：リサイズ画像の画像分類をTensorFlowで実行
+８：[リサイズ画像の画像分類をTensorFlowで実行](Tensorflow)
 
-９：画像分類の結果をテキストで出力し、テキストを音声に変換再生
+９：[画像分類の結果をテキストで出力し、テキストを音声に変換再生](Espeak)
 
-１０：ストックした画像と分類結果をブラウザで都度確認
+１０：[ストックした画像と分類結果をブラウザで確認](Flask)
 
-１１：一連の動きをCRON化して毎分実行
+１１：[一連の動きをCRON化して毎分実行](Crontab)
 
-１２：走行解析結果をブラウザ確認
+１２：[画像分類](Keras)
 
-１３：ロボット自動運転のチューニング
+１３：[ロボット自動運転のチューニング](Smartcar)
 
-１４：画像分類
+１４：[今後のビジョン](Vision)
 
-１５：今後のビジョン

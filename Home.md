@@ -1,5 +1,7 @@
 Welcome to the ikinari-ai wiki!
 
+０：[QA](Qa.md)
+
 １：[RaspberryPiとノートPCをローカル接続](Raspi2pc)
 
 ２：[ArduinoIDEをインストールしてノートPCと接続](Arduino2pc)

@@ -2,7 +2,7 @@ Welcome to the ikinari-ai wiki!
 
 １：[RaspberryPiとノートPCをローカル接続](Raspi2pc)
 
-２：ArduinoIDEをインストールしてノートPCと接続
+２：[ArduinoIDEをインストールしてノートPCと接続](Arduino2pc)
 
 ３：i2c通信でHello World
 

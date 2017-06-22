@@ -5,7 +5,7 @@
 [Arduino-IDEをダウンロード](https://www.arduino.cc/en/Main/Software)します。
 
 WindowsはArduinoフォルダの中の「Drivers」というフォルダに入っている「ArduinoUNO.inf」を指定して、ドライバをインストールして下さい。
-MacはFTDIのドライバをインストールする必要があります。以下の通りインストールを行って下さい。
+Macは[FTDIのドライバをインストール](http://www.ftdichip.com/Drivers/VCP.htm)して下さい。
 
 ## Arduino IDEを起動
 

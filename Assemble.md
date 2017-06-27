@@ -4,6 +4,6 @@
 
 ３：グルーガンを温めて４本のストローの芯の中に流し込み少し溢れた状態にしてRaspberryPiに密着させます。
 
-![足の接着](https://github.com/bluemooninc/ikinari-ai/wiki/img/strowfw.jpg "Strow")
+![足の接着](https://user-images.githubusercontent.com/1677443/27603531-55e3b2dc-5bb1-11e7-8958-a417e9291367.jpg)
 
 ４：Arduino側もグルーガンでストローの頭に盛り上げて蓋をします。上手く接着出来たら完成です。

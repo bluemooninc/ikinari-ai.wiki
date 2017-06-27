@@ -2,33 +2,35 @@ Welcome to the ikinari-ai wiki!
 
 ０：[QA](Qa)
 
-１：[RaspberryPiとノートPCをローカル接続](Raspi2pc)
+１：[組み立て](Assemble)
 
-２：[ArduinoIDEをインストールしてノートPCと接続](Arduino2pc)
+２：[RaspberryPiとノートPCをローカル接続](Raspi2pc)
 
-３：[i2c通信でHello World](I2c)
+３：[ArduinoIDEをインストールしてノートPCと接続](Arduino2pc)
 
-４：[RaspberryPiのコマンドをArduinoで受け取ってモータを駆動させる](Motor)
+４：[i2c通信でHello World](I2c)
 
-５：[USBカメラをRaspberryPiに繋いで画像取得](Webcam)
+５：[RaspberryPiのコマンドをArduinoで受け取ってモータを駆動させる](Motor)
 
-６：[Wi-Fi設定](Wifi)
+６：[USBカメラをRaspberryPiに繋いで画像取得](Webcam)
 
-７：[ボタン長押しでシャットダウン](Shutdown)
+７：[Wi-Fi設定](Wifi)
 
-８：[取得画像をリサイズして保存](Resize)
+８：[ボタン長押しでシャットダウン](Shutdown)
 
-９：[リサイズ画像の画像分類をTensorFlowで実行](Tensorflow)
+９：[取得画像をリサイズして保存](Resize)
 
-１０：[画像分類の結果をテキストで出力し、テキストを音声に変換再生](Espeak)
+１０：[リサイズ画像の画像分類をTensorFlowで実行](Tensorflow)
 
-１１：[ストックした画像と分類結果をブラウザで確認](Flask)
+１１：[画像分類の結果をテキストで出力し、テキストを音声に変換再生](Espeak)
 
-１２：[一連の動きをCRON化して毎分実行](Crontab)
+１２：[ストックした画像と分類結果をブラウザで確認](Flask)
 
-１３：[画像分類](Keras)
+１３：[一連の動きをCRON化して毎分実行](Crontab)
 
-１４：[ロボット自動運転のチューニング](Smartcar)
+１４：[画像分類](Keras)
 
-１５：[今後のビジョン](Vision)
+１５：[ロボット自動運転のチューニング](Smartcar)
+
+１６：[今後のビジョン](Vision)
 

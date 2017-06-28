@@ -4,6 +4,8 @@
 
 ２：４つの足が水平になる様に長さを調整し、はみ出た分はハサミでカットします。
 
+![arduino3cm](https://user-images.githubusercontent.com/1677443/27649793-cb9e3f62-5c6d-11e7-8631-859e557cb031.jpg)
+
 ３：グルーガンを温めて４本のストローの芯の中に流し込み少し溢れた状態にしてRaspberryPiに密着させます。この時、ストローの半円がRaspberryPiに乗る状態がちょうど良いです。
 
 ![足の接着](https://user-images.githubusercontent.com/1677443/27603531-55e3b2dc-5bb1-11e7-8958-a417e9291367.jpg)

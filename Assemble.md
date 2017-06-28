@@ -25,3 +25,9 @@ L298Nという名称のモータードライバーを RaspberryPi に接合し�
 表に返して今度は Arduino と接合します。
 
 ![l298arduino](https://user-images.githubusercontent.com/1677443/27649619-3f3df616-5c6d-11e7-97f7-a2a1f7aa2d52.jpg)
+
+## LCD と Raspberry Pi の接続
+
+LCD は 1602A という型番の LCD を i2C シリアル通信で Raspberry Pi と接続します。
+
+![1602raspi](https://user-images.githubusercontent.com/1677443/27650292-68aaeda4-5c6f-11e7-98df-84c9107069fd.jpg)

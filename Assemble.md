@@ -13,3 +13,5 @@
 
 L298Nという名称のモータードライバーを RaspberryPi に接合します。正式名称は、 L298N Dual H-Bridge Motor Controller module です。
 ２つのDCモーターを駆動させるパワーがあります。
+
+![L298N](https://user-images.githubusercontent.com/1677443/27649424-af257f86-5c6c-11e7-86e6-1140092cafb3.jpg)

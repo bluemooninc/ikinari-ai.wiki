@@ -36,5 +36,4 @@ LCD は 1602A という型番の LCD を i2C シリアル通信で Raspberry Pi 
 
 Arduino と モータードライバを接続します。
 
-![arduino298n](https://user-images.githubusercontent.com/1677443/27650678-8b58ec6a-5c70-11e7-8339-6c8a126092fc.jpg)
-
+![arduino298n](https://user-images.githubusercontent.com/1677443/27650762-e9a0a56a-5c70-11e7-8af8-eb436b8928af.jpg)

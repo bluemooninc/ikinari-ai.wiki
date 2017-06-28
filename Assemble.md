@@ -2,6 +2,8 @@
 
 １：ストローを３Cmの長さに４本切り、Arduinoの４つの穴にねじ込みます。
 
+![3cmstrow](https://user-images.githubusercontent.com/1677443/27649925-3d2c9868-5c6e-11e7-9827-43c23d2c1ad5.jpg)
+
 ２：４つの足が水平になる様に長さを調整し、はみ出た分はハサミでカットします。
 
 ![arduino3cm](https://user-images.githubusercontent.com/1677443/27649793-cb9e3f62-5c6d-11e7-8631-859e557cb031.jpg)

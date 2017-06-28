@@ -15,3 +15,9 @@ L298Nという名称のモータードライバーを RaspberryPi に接合し�
 ２つのDCモーターを駆動させるパワーがあります。
 
 ![L298N](https://user-images.githubusercontent.com/1677443/27649424-af257f86-5c6c-11e7-86e6-1140092cafb3.jpg)
+
+## モータードライバーと Arduinoの接合
+
+表に返して今度は Arduino と接合します。
+
+![l298arduino](https://user-images.githubusercontent.com/1677443/27649619-3f3df616-5c6d-11e7-97f7-a2a1f7aa2d52.jpg)

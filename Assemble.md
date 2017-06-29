@@ -38,7 +38,7 @@ LCD は 1602A という型番の LCD を i2C シリアル通信で Raspberry Pi 
 
 ## Arduino と L298N を接続
 
-Arduino と モータードライバを接続します。
+Arduino と モータードライバを接続します。Digital I/O の2,3,4,5 を使用します。
 
 ![shieldv5](https://user-images.githubusercontent.com/1677443/27715094-d764dd6c-5d6f-11e7-9e71-79e0317ad9d4.jpg)
 

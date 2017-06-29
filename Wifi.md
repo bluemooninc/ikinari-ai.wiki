@@ -10,7 +10,7 @@ $ arp -a
 ? (239.255.255.250) at 1:0:5e:7f:ff:fa on en0 ifscope permanent [ethernet]
 ```
 b8:27 で始まるMACアドレスが Raspberry Pi の印です。ですので上記なら 192.168.2.19 がIPアドレス。
-次にログインしま。
+次にログインします。
 
 ```
 $ ssh pi@192.168.2.19

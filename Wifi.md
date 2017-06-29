@@ -1,6 +1,6 @@
 # Wi-Fi 設定
 
-まず、 PC と Raspberry Pi を直結して、 Raspberry Pi の IP アドレスを確認します。(PC側にはDHCPサービスの実行が必要）
+まず、 PC と Raspberry Pi をLANケーブルで直結して、 Raspberry Pi の IP アドレスを確認します。(PC側にはDHCPサービスの実行が必要）
 
 ```
 $ arp -a

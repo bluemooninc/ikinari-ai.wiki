@@ -54,4 +54,6 @@ Shutdown は以下コマンドです。コマンドを打った後、緑のラ�
 ```
 $ sudo shutdown now
 ```
+HDMI ケーブルでディスプレイに繋ぐと、IPアドレスが表示されます。もしくは教材のボタンをワンプッシュすると、LCDに日付とIPアドレスが表示されます。
 
+![wifihdmi](https://user-images.githubusercontent.com/1677443/27697289-c048feec-5d2e-11e7-8fe6-8c23e956dbf3.jpg)

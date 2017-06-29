@@ -57,3 +57,6 @@ $ sudo shutdown now
 HDMI ケーブルでディスプレイに繋ぐと、IPアドレスが表示されます。もしくは教材のボタンをワンプッシュすると、LCDに日付とIPアドレスが表示されます。
 
 ![wifihdmi](https://user-images.githubusercontent.com/1677443/27697289-c048feec-5d2e-11e7-8fe6-8c23e956dbf3.jpg)
+
+![ipaddress](https://user-images.githubusercontent.com/1677443/27697697-f861d226-5d2f-11e7-9f64-07a4615615f6.jpg)
+

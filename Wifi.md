@@ -23,6 +23,9 @@ pi@192.168.2.19's password: <= (パスワード入力を求められますので
 ログイン出来たら、以下コマンドで Wi-Fiアダプタが利用可能か調べます。
 ```
 >ip addr
+(-省略-)
+3: wlan0: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc mq state DOWN group default qlen 1000
+    link/ether 00:0f:00:2e:62:db brd ff:ff:ff:ff:ff:ff
 ```
 wlan0: という記載のある行がWiFi
 

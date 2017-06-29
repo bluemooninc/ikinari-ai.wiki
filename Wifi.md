@@ -1,6 +1,26 @@
 # Wi-Fi 設定
 
-まず、Wi-Fiアダプタが利用可能か調べます。
+まず、 PC と Raspberry Pi を直結して、 Raspberry Pi の IP アドレスを確認します。(PC側にはDHCPサービスの実行が必要）
+
+```
+$ arp -a
+? (192.168.0.1) at 0:10:18:de:ad:5 on en0 ifscope [ethernet]
+? (192.168.2.19) at b8:27:eb:7d:59:bb on bridge100 ifscope [bridge]
+? (224.0.0.251) at 1:0:5e:0:0:fb on en0 ifscope permanent [ethernet]
+? (239.255.255.250) at 1:0:5e:7f:ff:fa on en0 ifscope permanent [ethernet]
+```
+b8:27 で始まるMACアドレスが Raspberry Pi の印です。ですので上記なら 192.168.2.19 がIPアドレス。
+次にログインしま。
+
+```
+$ ssh pi@192.168.2.19
+The authenticity of host '192.168.2.19 (192.168.2.19)' can't be established.
+ECDSA key fingerprint is SHA256:Voz+RdajbDN6OqnP137eZDn6HpJLARPFt8bUiwRQ0IE.
+Are you sure you want to continue connecting (yes/no)? yes ## <= (yesを入力します）
+Warning: Permanently added '192.168.2.19' (ECDSA) to the list of known hosts.
+pi@192.168.2.19's password: <= (パスワード入力を求められますので、自分で変更していないなら raspberry です。
+```
+ログイン出来たら、以下コマンドで Wi-Fiアダプタが利用可能か調べます。
 ```
 >ip addr
 ```

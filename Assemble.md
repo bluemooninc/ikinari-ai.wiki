@@ -73,6 +73,8 @@ Raspberry Pi から 1602A まで接続したら、三又のケーブルを Ardui
 
 PAM8403 は、5V電力のDクラス・オーディオアンプのボードで、この電源供給を Arduino の Sensor Shield V5 から取ります。L298N は前述のモータードライブですがこれも同様に Arduino の Sensor Shield V5 から取ります。ここで、二又に電源ケーブルを作って接続します。
 
+![amp](https://user-images.githubusercontent.com/1677443/27746955-3cf87b18-5e04-11e7-95ee-d91e462c1473.jpg)
+
 ## DCモーターとの接続
 
 左側端子台は左のDCモーターの端子と接続し電流の方向は、IN1、IN2の入力内容により、正・逆となります。

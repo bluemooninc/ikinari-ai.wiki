@@ -43,7 +43,11 @@ Arduino と モータードライバを接続します。Digital I/O の2,3,4,5 
 
 ![shieldv5](https://user-images.githubusercontent.com/1677443/27715094-d764dd6c-5d6f-11e7-9e71-79e0317ad9d4.jpg)
 
-モータードライバ側は写真の右から1,2,3,4となります。
+モータードライバ側は写真の右から1,2,3,4となります。それぞれデジタル信号を受け取ると以下の処理が実行されます。
+IN1 - OUT1側が正極、OUT2側が負極になる
+IN2 - OUT1側が負極、OUT2側が正極になる
+IN3 - OUT3側が正極、OUT4側が負極になる
+IN4 - OUT3側が負極、OUT4側が正極になる
 
 ![arduino298n](https://user-images.githubusercontent.com/1677443/27650762-e9a0a56a-5c70-11e7-8af8-eb436b8928af.jpg)
 

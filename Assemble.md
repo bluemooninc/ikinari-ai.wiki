@@ -86,3 +86,5 @@ OUT1・OUT2にDCモーターを接続します。
 
 右側端子台は右のDCモーターの端子と接続し電流の方向は、IN3、IN4の入力内容により、正・逆となります。
 OUT3・OUT4にDCモーターを接続します。
+
+![motor298n](https://user-images.githubusercontent.com/1677443/27748123-19ac37f8-5e09-11e7-8bcd-2ac205874e7b.jpg)

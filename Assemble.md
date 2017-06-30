@@ -29,6 +29,7 @@ L298Nという名称のモータードライバーを RaspberryPi に接合し�
 ## LCD と Raspberry Pi の接続
 
 LCD は 1602A という型番の LCD を i2C シリアル通信で Raspberry Pi と接続します。PIN配列の2（V）,3(SDA),5(SCL),9(G)を使用します。
+SDAはシリアルデータで、SCLはシリアルクロックを意味します。
 
 ![raspberry_gpio-pins_b_plus](https://user-images.githubusercontent.com/1677443/27714719-ba543986-5d6d-11e7-918b-3107a5e6bb98.jpg)
 

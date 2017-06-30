@@ -67,6 +67,7 @@ Raspberry Pi から 1602A まで接続したら、三又のケーブルを Ardui
 
 サーボモーター(SG90)と Arduino を接続します。サーボモーターは回転数や回転角度を指定し制御できる事がDCモーターとの違いです。SG90は約5Vで駆動し、0.1秒で60度軸が回転するスペックです。Arduinoからは、PWM(Plus Width Modulation：パルス幅変調)出力を使用して制御します。PWMは、矩形波の周波数を0 - 255 の段階で出力する事が出来、SG90はこのパルス波の周波数に従って角度を変更します。
 
+![arduinosg90](https://user-images.githubusercontent.com/1677443/27746511-71475b52-5e02-11e7-8531-faf1dacca586.jpg)
 
 
 ## DCモーターとの接続

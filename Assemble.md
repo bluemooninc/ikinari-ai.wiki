@@ -77,6 +77,8 @@ PAM8403 は、 5V 電力入力で 3W 2CH 出力のDクラス・オーディオ�
 
 ![amp](https://user-images.githubusercontent.com/1677443/27746955-3cf87b18-5e04-11e7-95ee-d91e462c1473.jpg)
 
+![amparduino](https://user-images.githubusercontent.com/1677443/27747448-1cf23c76-5e06-11e7-8b84-95686e53baec.jpg)
+
 ## DCモーターとの接続
 
 左側端子台は左のDCモーターの端子と接続し電流の方向は、IN1、IN2の入力内容により、正・逆となります。

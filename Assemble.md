@@ -61,6 +61,8 @@ Raspberry Pi から 1602A まで接続したら、三又のケーブルを Ardui
 
 超音波センサー(HC-SR04)と Arduino を接続します。この超音波センサーは非接触で2～400cmの距離を3mmの精度で測距する事が出来ます。
 
+![arduinohc](https://user-images.githubusercontent.com/1677443/27744516-b79dac8a-5dfa-11e7-9342-41d88426d89c.jpg)
+
 ## DCモーターとの接続
 
 左側端子台は左のDCモーターの端子と接続し電流の方向は、IN1、IN2の入力内容により、正・逆となります。

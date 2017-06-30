@@ -91,6 +91,11 @@ OUT3・OUT4にDCモーターを接続します。
 
 ## ヘッドマウントの組み立て
 
-最終段階、ヘッドマウントを組み立てます。USBウェブカメラに、超音波センサー(HS-SR04)、LCDディスプレイ(1602A)を盛り付けて針金で止めます。Raspberry Pi 側に WebCam, WiFi を接続して、大容量リチウムイオンバッテリー（同時出力3.0A以上）を Arduino, Raspberry Pi の電源接続します。
-
+最終段階、ヘッドマウントを組み立てます。USBウェブカメラに、超音波センサー(HS-SR04)、LCDディスプレイ(1602A)を盛り付けて針金で止めます。
 ![headmount](https://user-images.githubusercontent.com/1677443/27748411-550c6fa6-5e0a-11e7-9f18-f4c46781aff9.jpg)
+
+## USB 電源周りの接続
+
+Raspberry Pi 側に WebCam, WiFi を接続して、大容量リチウムイオンバッテリー（同時出力3.0A以上）を Arduino, Raspberry Pi の電源接続します。
+
+![usbpower](https://user-images.githubusercontent.com/1677443/27749050-d24ef20c-5e0c-11e7-87d5-30681d8126d7.jpg)

@@ -37,6 +37,13 @@ SDAはシリアルデータで、SCLはシリアルクロックを意味しま�
 
 ![1602raspi](https://user-images.githubusercontent.com/1677443/27650292-68aaeda4-5c6f-11e7-98df-84c9107069fd.jpg)
 
+## 1602A と Arduino を接続
+
+Raspberry Pi から 1602A まで接続したら、三又のケーブルを Arduino まで接続します。 Arduino 側の Sensor Shield V5 のシリアル入力 A5 に SCL A4 に SDA を接続します。 VCC , GND はそれぞれ A4, A5 の空いているポートへ接続します。
+
+![arduino1602a](https://user-images.githubusercontent.com/1677443/27743298-788ed4fa-5df6-11e7-88ff-6564ace92fca.jpg)
+
+
 ## Arduino と L298N を接続
 
 Arduino と モータードライバを接続します。Digital I/O の2,3,4,5 を使用します。

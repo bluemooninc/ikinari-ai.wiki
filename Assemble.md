@@ -98,4 +98,4 @@ OUT3・OUT4にDCモーターを接続します。
 
 Raspberry Pi 側に WebCam, WiFi を接続して、大容量リチウムイオンバッテリー（同時出力3.0A以上）を Arduino, Raspberry Pi の電源接続します。
 
-![usbpower](https://user-images.githubusercontent.com/1677443/27749050-d24ef20c-5e0c-11e7-87d5-30681d8126d7.jpg)
+![usbpower](https://user-images.githubusercontent.com/1677443/27749110-1a40798c-5e0d-11e7-9528-b25e5dbe28c1.jpg)

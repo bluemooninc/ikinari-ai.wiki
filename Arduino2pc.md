@@ -20,3 +20,8 @@ Macはアプリケーションフォルダに移動したArduino IDEのアイコ
 
 http://trac.switch-science.com/wiki/Arduino
 
+## プログラムのコンパイルとアップロード
+
+以下、URLからプログラムをダウンロードして解凍し、smartcar_1602aフォルダの、smartcar_1602a.inoを Arduino IDE でコンパイルし、Arduinoへアップロードします。
+
+https://github.com/bluemooninc/smartcar

@@ -92,11 +92,12 @@ OUT3・OUT4にDCモーターを接続します。
 
 ## ヘッドマウントの組み立て
 
-最終段階、ヘッドマウントを組み立てます。USBウェブカメラに、超音波センサー(HS-SR04)、LCDディスプレイ(1602A)を盛り付けて針金で止めます。
+USBウェブカメラに、超音波センサー(HS-SR04)、LCDディスプレイ(1602A)を盛り付けて針金で止めます。
+
 ![headmount](https://user-images.githubusercontent.com/1677443/27748411-550c6fa6-5e0a-11e7-9f18-f4c46781aff9.jpg)
 
 ## USB 電源周りの接続
 
-Raspberry Pi 側に WebCam, WiFi を接続して、大容量リチウムイオンバッテリー（同時出力3.0A以上）を Arduino, Raspberry Pi の電源接続します。
+Raspberry Pi 側に WebCam, WiFi を接続して、大容量リチウムイオンバッテリー（同時出力3.0A以上）を Arduino, Raspberry Pi の電源接続します。ikinari-ai 講習用のSDカードが Raspberry Pi にセットされていれば、電源ONでOSが立ち上がり、画面キャプチャー、画像解析、音声合成出力、Arduino制御の一連のプログラム自動実行されます。
 
 ![usbpower](https://user-images.githubusercontent.com/1677443/27749110-1a40798c-5e0d-11e7-9528-b25e5dbe28c1.jpg)

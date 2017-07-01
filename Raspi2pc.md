@@ -9,7 +9,7 @@ Windowsの場合は、[Open DHCP Server](https://ja.osdn.net/projects/sfnet_dhcp
 
 ## 接続
 
-RaspberryPi(以後RPi)とNotePCをLanケーブルで接続しUSB電源を接続。arpコマンドで、RPiのIPアドレスを調査
+RaspberryPi(以後RPi)とNotePCをLanケーブルで接続しUSB電源を接続。arpコマンドで、Raspberry PiのIPアドレスを調査します。
 
 ```
 mbp15:dev bluemooninc$ arp -a

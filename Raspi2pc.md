@@ -44,7 +44,7 @@ DHCPRange=192.168.1.20-192.168.1.99
 
 [GLOBAL_OPTIONS]
 #ルータのDHCPを無効にしてここを有効にする
-DomainServer=192.168.1.100
+DomainServer=192.168.1.1
 Router=192.168.100.1
 ```
 

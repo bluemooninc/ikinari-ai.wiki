@@ -10,42 +10,25 @@ Windowsの場合は、[Open DHCP Server](https://ja.osdn.net/projects/sfnet_dhcp
 ### Windows 7/8/10
 
 ローカルネットワーク の EtherNet のプロパティにて IPv4 の設定をDHCP取得より固定に変更します。
-IPアドレス　192.168.1.100
+IPアドレス　192.168.1.1
 サブネットマスク　255.255.255.0
 デフォルトゲートウェイ　192.168.1.1
 
 OpenDHCPServerのフォルダに移動して OpenDHCPServer.ini を編集します。
 
 ```
-[LISTEN_ON]
-#リスンアドレス＝指定しない(自分)
-
-[LOGGING]
-#ログ出力レベル＝なし
-LogLevel=None
-
-[REPLICATION_SERVERS]
-#ネットワーク内のOpenDHCPServer間での同期設定＝しない。
-
-[HTTP_INTERFACE]
-#WEB用ステータス表示＝指定しない＝デフォルトで6789ポート
-
-#８件までクライアントの制限ができる＝指定しない
-;HTTPClient=192.168.0.11
-;HTTPClient=192.168.23.123
-
-#WEBステータスのタイトル＝指定しない
-;HTTPTitle=This is Custom Title
-
 [RANGE_SET]
 #DHCPのリリース範囲
-DHCPRange=192.168.1.20-192.168.1.99
-
+DHCPRange=192.168.1.2-192.168.1.255
+Router=192.168.1.1
+BroadcastAddress=192.168.1.255
 
 [GLOBAL_OPTIONS]
 #ルータのDHCPを無効にしてここを有効にする
 DomainServer=192.168.1.1
-Router=192.168.100.1
+SubnetMask=255.255.255.0
+AddressTime=86400
+#86400s=24h
 ```
 
 ## 接続

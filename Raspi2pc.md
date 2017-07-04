@@ -4,36 +4,17 @@ Raspi2pc
 
 ## DHCPサーバの設定
 
-Macの場合は「システム設定>>ネットワーク>>DHCPサーバを使用」の順に設定します。
-Windowsの場合は、[Open DHCP Server](https://ja.osdn.net/projects/sfnet_dhcpserver/)をインストールして有効にします。
+ノートパソコンに　DHCPサービスを組み込むと Raspberry Pi を LANケーブルで直結しダイレクトにコンソールログインする事ができます。
 
-### Windows 7/8/10
+Macの場合は「システム設定>>ネットワーク>>DHCPサーバを使用」の順に設定します。Ubuntu な方は良しなに・・・。
 
-ローカルネットワーク の EtherNet のプロパティにて IPv4 の設定をDHCP取得より固定に変更します。
-IPアドレス　192.168.1.1
-サブネットマスク　255.255.255.0
-デフォルトゲートウェイ　192.168.1.1
-
-OpenDHCPServerのフォルダに移動して OpenDHCPServer.ini を編集します。
-
-```
-[RANGE_SET]
-#DHCPのリリース範囲
-DHCPRange=192.168.1.2-192.168.1.255
-Router=192.168.1.1
-BroadcastAddress=192.168.1.255
-
-[GLOBAL_OPTIONS]
-#ルータのDHCPを無効にしてここを有効にする
-DomainServer=192.168.1.1
-SubnetMask=255.255.255.0
-AddressTime=86400
-#86400s=24h
-```
+しかし、Windowsの場合は OpenDHCP Server や DHCP server for Windows がありますが、Windows10の最新環境で試したところ上手く行きませんでした。Windowsクライアントにはサーバ系サービスが組み込みにくい傾向にあるので本講座では致し方なく諦め、ルーターやWiFiから提供される DHCP サービスを利用して進めます。
 
 ## 接続
 
-RaspberryPi(以後RPi)とNotePCをLanケーブルで接続しUSB電源を接続。arpコマンドで、Raspberry PiのIPアドレスを調査します。
+ダイレクト接続の場合、RaspberryPi(以後RPi)とNotePCをLanケーブルで接続しUSB電源を接続。arpコマンドで、Raspberry PiのIPアドレスを調査します。
+
+LANケーブルでハブやルータに接続した場合は、HDMIケーブルをディスプレイに接続して起動画面より IP アドレスを確認します。本講座の SDカードを持っている場合組み上げたロボットの LCD ディスプレイに IPアドレスが表示されるのを待ちます。
 
 ```
 mbp15:dev bluemooninc$ arp -a

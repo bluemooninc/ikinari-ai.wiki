@@ -10,7 +10,7 @@ Macの場合は「システム設定>>ネットワーク>>DHCPサーバを使用
 
 しかし、Windowsの場合は OpenDHCP Server や DHCP server for Windows がありますが、Windows10の最新環境で試したところ上手く行きませんでした。Windowsクライアントにはサーバ系サービスが組み込みにくい傾向にあるので本講座では致し方なく諦め、ルーターやWiFiから提供される DHCP サービスを利用して進めます。
 
-## 接続
+## ダイレクト接続
 
 ダイレクト接続の場合、RaspberryPi(以後RPi)とNotePCをLanケーブルで接続しUSB電源を接続。arpコマンドで、Raspberry PiのIPアドレスを調査します。
 

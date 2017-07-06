@@ -4,9 +4,10 @@ Raspi2pc
 
 ## Wifi接続
 
-Raspberry Pi に SSH 接続するもっとも簡便な方法です。Raspberry Pi 2B の初期設定には、HDMIディスプレイとUSBキーボードとUSB-WiFiドングルが必要です。設定方法は[別ページ](https://github.com/bluemooninc/ikinari-ai/wiki/Wifi)を参照ください。
 
-Raspberry Pi の USBインターフェース に WiFi ドングルを接続してそのIPアドレスに SSH で接続します。講習会では今後こちらをメインに行なっていきます。理由は、有線LANではハブを用意し敷設する準備が必要ですし、ダイレクト接続はWindows環境では厳しい傾向にあるためです。
+Raspberry Pi の USBインターフェース に WiFi ドングルを接続してそのIPアドレスに SSH で接続します。Raspberry Pi 2B の初期設定には、HDMIディスプレイとUSBキーボードとUSB-WiFiドングルが必要です。設定方法は[別ページ](https://github.com/bluemooninc/ikinari-ai/wiki/Wifi)を参照ください。
+
+講習会では今後こちらをメインに行ないます。理由は、有線LANではハブを用意し敷設する準備が必要ですし、ダイレクト接続はWindows環境では厳しい傾向にあるためです。
 
 講習会の会場では、講師の MacBook から WiFi 環境に接続し、その MacBook より DHCPサービスを提供し、 AirMac Extreme をルーター+DHCPモードで内部LANを提供します。会場では、参加者は AirMac Extreme に設定した SSID,Password に接続して Raspberry Pi に SSH ログインします。この環境により、１つの AirMac Extreme で最大25台の Raspberry Pi と参加者のパソコン接続が可能となります。さらに人数が多い場合はブリッジモードにした AirMac Extreme を 25人 x 台数で設営します。
 

@@ -4,7 +4,7 @@ Raspi2pc
 
 ## Wifi接続
 
-Raspberry Pi に SSH 接続するもっとも簡便な方法です。Raspberry Pi 2B の初期設定には、HDMIディスプレイとUSBキーボードとUSB-WiFiドングルが必要です。設定方法は(別ページ)[https://github.com/bluemooninc/ikinari-ai/wiki/Wifi]を参照ください。
+Raspberry Pi に SSH 接続するもっとも簡便な方法です。Raspberry Pi 2B の初期設定には、HDMIディスプレイとUSBキーボードとUSB-WiFiドングルが必要です。設定方法は[別ページ](https://github.com/bluemooninc/ikinari-ai/wiki/Wifi)を参照ください。
 
 Raspberry Pi の USBインターフェース に WiFi ドングルを接続してそのIPアドレスに SSH で接続します。講習会では今後こちらをメインに行なっていきます。理由は、有線LANではハブを用意し敷設する準備が必要ですし、ダイレクト接続はWindows環境では厳しい傾向にあるためです。
 

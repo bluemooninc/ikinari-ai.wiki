@@ -2,15 +2,11 @@ Raspi2pc
 
 # 1:RaspberryPiとノートPCをローカル接続
 
-## DHCPサーバの設定
+## ダイレクト接続
 
 ノートパソコンに　DHCPサービスを組み込むと Raspberry Pi を LANケーブルで直結しダイレクトにコンソールログインする事ができます。
 
-Macの場合は「システム設定>>ネットワーク>>DHCPサーバを使用」の順に設定します。Ubuntu な方は良しなに・・・。
-
-しかし、Windowsの場合は OpenDHCP Server や DHCP server for Windows がありますが、Windows10の最新環境で試したところ上手く行きませんでした。Windowsクライアントにはサーバ系サービスが組み込みにくい傾向にあるので本講座では致し方なく諦め、ルーターやWiFiから提供される DHCP サービスを利用して進めます。
-
-## ダイレクト接続
+Macの場合は「システム設定>>ネットワーク>>DHCPサーバを使用」の順に設定します。Ubuntuにはisc-dhcp-serverが良いです。Windowsの場合は OpenDHCP Server や DHCP server for Windows がありますが、Windows10の最新環境で試したところ上手く行きませんでした。Windowsクライアントにサーバ系サービスは組み込みにくいので、ルーターやWiFiから提供される DHCP サービスを利用する事をお勧めします。
 
 ダイレクト接続の場合、RaspberryPi(以後RPi)とNotePCをLanケーブルで接続しUSB電源を接続。arpコマンドで、Raspberry PiのIPアドレスを調査します。
 

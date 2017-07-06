@@ -1,6 +1,7 @@
 # Wi-Fi 設定
 
-まず、 PC と Raspberry Pi をLANケーブルで直結して、 Raspberry Pi の IP アドレスを確認します。(PC側には事前にDHCPサービスの実行が必要）
+PC と Raspberry Pi をLANケーブルで直結した場合、 Raspberry Pi の IP アドレスを確認します。(PC側には事前にDHCPサービスの実行が必要）
+HDMIディスプレイとUSBキーボードで接続している場合は、ログインして次項より先の解説に進みます。
 
 ```
 $ arp -a
@@ -20,7 +21,9 @@ Are you sure you want to continue connecting (yes/no)? yes ## <= (yesを入力�
 Warning: Permanently added '192.168.2.19' (ECDSA) to the list of known hosts.
 pi@192.168.2.19's password: <= (パスワード入力を求められますので、自分で変更していないなら raspberry です。
 ```
+
 ログイン出来たら、以下コマンドで Wi-Fiアダプタが利用可能か調べます。
+
 ```
 >ip addr
 (-省略-)

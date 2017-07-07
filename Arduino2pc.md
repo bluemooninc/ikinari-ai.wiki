@@ -53,10 +53,13 @@ http://trac.switch-science.com/wiki/Arduino
 
 ## プログラムのコンパイルとアップロード
 
-以下、URLからプログラムをダウンロードして解凍し、smartcar_1602aフォルダの、smartcar_1602a.inoを Arduino IDE でコンパイルし、Arduinoへアップロードします。
+以下、URLからプログラムをダウンロードして解凍します。
 
 https://github.com/bluemooninc/smartcar
 
 ![smartcar_download](https://user-images.githubusercontent.com/1677443/27968828-99df83e2-6383-11e7-825c-9fc1edf17bd2.jpg)
+
+Arduino IDE の File Open で　smartcar_1602a フォルダの中から smartcar_1602a.ino を選択します。
+Arduino IDE でコンパイルし、Arduinoへアップロードします。
 
 ![compile](https://user-images.githubusercontent.com/1677443/27968709-172e9cb2-6383-11e7-8dbb-16b52d8eb901.jpg)

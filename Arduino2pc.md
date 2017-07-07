@@ -31,6 +31,15 @@ http://download.makeblock.com/mblock/CH34x_Install_V1.3.pkg
 
 https://tzapu.com/ch340-ch341-serial-adapters-macos-sierra/
 
+再起動後に Arduino をUSBポートに接続して、 ls -l /dev/tty.* をコマンドライン実行します。
+tty.wchusbserial1410 が表示されれば、認識成功です。
+
+```
+mbp15:~ bluemooninc$ ls -l /dev/tty.*
+crw-rw-rw-  1 root  wheel   19,   0  7  8 01:36 /dev/tty.Bluetooth-Incoming-Port
+crw-rw-rw-  1 root  wheel   19,   2  7  8 01:39 /dev/tty.wchusbserial1410
+```
+
 ## Arduino IDEを起動
 
 Windowsは展開したフォルダのarduino.exeをダブルクリックして下さい。

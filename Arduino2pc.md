@@ -6,6 +6,8 @@
 
 ## Arduino UNO と PC の接続
 
+![arduino2pc](https://user-images.githubusercontent.com/1677443/27968548-637bdb94-6382-11e7-87d2-8ec7c321dba8.jpg)
+
 Windows10, Mac OS X (10.12)では、Arduino UNO をUSBケーブルで接続すると認識されます。
 
 Windows7,8はArduino UNOを接続した際にドライバーのインストールが求められます。ダウンロードして解凍したフォルダの中の「Drivers」というフォルダよりドライバをインストールして下さい。

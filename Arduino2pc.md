@@ -27,6 +27,10 @@ CH340のドライバをダウンロードしてインストールし、再起動
 
 http://download.makeblock.com/mblock/CH34x_Install_V1.3.pkg
 
+また、こちらのドライバも有効な様です。（試してません）
+
+https://tzapu.com/ch340-ch341-serial-adapters-macos-sierra/
+
 ## Arduino IDEを起動
 
 Windowsは展開したフォルダのarduino.exeをダブルクリックして下さい。

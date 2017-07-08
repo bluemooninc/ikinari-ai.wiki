@@ -1,5 +1,16 @@
 Welcome to the ikinari-ai wiki!
 
+いきなりAIは、RaspberryPi, Arduino を使用してAIロボットを組み立てるプロジェクトです。2017年より月一回のワークショップを開催しています。
+[Facebook公開グループも自由参加](https://www.facebook.com/groups/505688313107873/)で入会できます。
+
+ワークショップ 開催履歴
+
+[2017/7/23](https://study-ai.doorkeeper.jp/events/60484)
+
+[2017/7/23](https://study-ai.doorkeeper.jp/events/61818)
+
+＃＃　目次
+
 ０：[QA](Qa)
 
 １：[組み立て](Assemble)

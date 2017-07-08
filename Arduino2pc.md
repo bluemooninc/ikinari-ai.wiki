@@ -47,6 +47,8 @@ crw-rw-rw-  1 root  wheel   19,   2  7  8 01:39 /dev/tty.wchusbserial1410
 Windowsは展開したフォルダのarduino.exeをダブルクリックして下さい。
 Macはアプリケーションフォルダに移動したArduino IDEのアイコンをダブルクリックして下さい。
 
+Tools > Port より、USBシリアル接続を選択します。
+
 詳しくは、以下スイッチサイエンスのリンクの説明を参考にします。
 
 http://trac.switch-science.com/wiki/Arduino

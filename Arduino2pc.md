@@ -8,12 +8,20 @@
 
 ![arduino2pc](https://user-images.githubusercontent.com/1677443/27968548-637bdb94-6382-11e7-87d2-8ec7c321dba8.jpg)
 
-Windows10, Mac OS X (10.12)では、Arduino UNO をUSBケーブルで接続すると認識されます。
+## Windows の場合
 
-Windows7,8はArduino UNOを接続した際にドライバーのインストールが求められます。ダウンロードして解凍したフォルダの中の「Drivers」というフォルダよりドライバをインストールして下さい。
-Macで古いOSを使用している場合は接続しても認識されない場合があります。この場合は[FTDIのドライバをインストール](http://www.ftdichip.com/Drivers/VCP.htm)が必要になります。
+ダウンロードしたファイルをすべて展開を選びCドライブのルートへ解凍します。そのフォルダの中にある arduino.exe をピンでとめればショートカットに登録できます。
 
-## Mac OS X Sierra で OSがハングアップ
+ドライバは、Arduino IDE を解凍したフォルダ「Drivers」というフォルダが存在するのでこちらよりドライバをインストールして下さい。インストール方法は以下を参考にします。
+
+https://startingelectronics.org/software/arduino/installing-arduino-software-windows-10/
+
+
+## Mac OS X の場合
+
+Macで接続しても認識されない場合[FTDIのドライバをインストール](http://www.ftdichip.com/Drivers/VCP.htm)が必要になります。
+
+### Sierra で OSがハングアップ
 
 Arduino を MacBook Pro に繋いでいきなりハングアップしてしまいましたので記事を追加します。解決方法は以下URLの記載通り。
 

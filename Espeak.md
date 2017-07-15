@@ -7,6 +7,7 @@ Raspberry Pi の 画像出力フォルダに TensorFlow で解析した結果の
 >cd ikinari-ai
 >python espeak.py
 ```
+このプログラムは、 /home/pi/ikinari-ai/static/img/*.jpg.txt のファイルで最新の解析結果を音声合成で喋ります。
 
 以下は、Ubuntu等のPCで行う時のインストール例です。
 

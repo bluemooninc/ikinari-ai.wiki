@@ -1,4 +1,4 @@
-# リサイズ画像の画像分類をTensorFlowで実行
+# リサイズ画像の画像分類をTensorFlowで解析実行
 
 リサイズされた画像データを読み込んで分類器に掛けます。
 教材中のロジックは xception を使用しています。
@@ -8,6 +8,7 @@
 ResNet, Inception, xception 
 
 以下のプログラムで分類が行われ結果のテキストがブラウジング用のイメージフォルダに出力されます。
+出力されるファイルは /home/pi/ikinari-ai/static/img/ です。
 
 ```
 >cd ~/ikinari-ai

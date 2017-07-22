@@ -16,6 +16,9 @@
 
 https://startingelectronics.org/software/arduino/installing-arduino-software-windows-10/
 
+## FTDI ドライバーについて
+
+Arduinoはパソコンとの通信に、USBシリアル変換器(USBシリアルアダプタ)を使用しています。そしてUSBシリアル変換に使われるICに、FTDI社のICを用いているのでこのドライバーが必要となります。最近では Mac/Windows 共に OS Update でインストールされますが、必要に応じてドライバをインストールする必要があります。
 
 ## Mac OS X の場合
 

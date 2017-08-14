@@ -24,3 +24,18 @@ Bus 001 Device 004: ID 058f:5608 Alcor Micro Corp.
 ```
 scp pi@192.168.2.18:~/tmp.jpg .  ## PCで確認
 ```
+
+## Trouble Shooting
+
+lsusb で認識されているのに以下 time out メッセージとなる事がありました。
+```
+--- Capturing frame...
+Timed out waiting for frame!
+No frames captured.
+```
+
+この場合、 uvcvideo モジュールを削除して再度設定すると成功します。
+```
+pi@raspberrypi:~$ sudo rmmod uvcvideo
+pi@raspberrypi:~$ sudo modprobe uvcvideo nodrop=1 timeout=5000 quirks=0x80
+```

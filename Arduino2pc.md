@@ -22,7 +22,12 @@ Arduinoはパソコンとの通信に、USBシリアル変換器(USBシリアル
 
 ## Mac OS X の場合
 
-Macで接続しても認識されない場合[FTDIのドライバをインストール](http://www.ftdichip.com/Drivers/VCP.htm)が必要になります。
+Macで接続しても認識されない場合、CH340のドライバをダウンロードしてインストールし、再起動します。
+
+http://download.makeblock.com/mblock/CH34x_Install_V1.3.pkg
+
+こちらFTDI社のオリジナル・ドライバです。（参考用）
+[FTDIのドライバをインストール](http://www.ftdichip.com/Drivers/VCP.htm)
 
 ### Sierra で OSがハングアップ
 
@@ -35,11 +40,6 @@ http://www.mblock.cc/docs/run-makeblock-ch340-ch341-on-mac-os-sierra/
 sudo rm -rf /System/Library/Extensions/usb.kext
 sudo rm -rf /Library/Extensions/usbserial.kext
 ```
-
-CH340のドライバをダウンロードしてインストールし、再起動します。
-
-http://download.makeblock.com/mblock/CH34x_Install_V1.3.pkg
-
 また、こちらのドライバも有効な様です。（試してません）
 
 https://tzapu.com/ch340-ch341-serial-adapters-macos-sierra/

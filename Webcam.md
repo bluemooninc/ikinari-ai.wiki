@@ -39,3 +39,11 @@ No frames captured.
 pi@raspberrypi:~$ sudo rmmod uvcvideo
 pi@raspberrypi:~$ sudo modprobe uvcvideo nodrop=1 timeout=5000 quirks=0x80
 ```
+
+lsusb で認識しているのにキャプチャー実行でデバイス認識しない。これは、電圧不足です。RaspberryPiは外部へのUSB給電が弱いので、モバイルバッテリーからGPIOのVOL,GNDにダイレクト給電するとより多くの電圧が流れます。
+
+```
+--- Capturing frame...
+VIDIOC_DQBUF: No such device
+No frames captured.
+```

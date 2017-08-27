@@ -54,7 +54,7 @@ IN4 - OUT3側が負極、OUT4側が正極になる
 
 ## 1602A と Arduino を接続
 
-Raspberry Pi から 1602A まで接続したら、三又のケーブルを Arduino まで接続します。 Arduino 側の Sensor Shield V5 のシリアル入力 A5 に SCL A4 に SDA を接続します。 VCCはArduinoに接続しません。未接続となります。GND は A5 のGポートへ接続します。
+Raspberry Pi から 1602A まで接続したら、三又のケーブルを Arduino まで接続します。 Arduino 側の Sensor Shield V5 のシリアル入力 A5 に SCL A4 に SDA を接続します。 VCCをArduinoに接続するとモーターがうまく動く場合や逆にRaspberryPiが動かない場合もあるので調整しながら接続するかしないか決めます。GND は A5 のGポートへ接続します。
 
 ![arduino1602a](https://user-images.githubusercontent.com/1677443/27743298-788ed4fa-5df6-11e7-88ff-6564ace92fca.jpg)
 

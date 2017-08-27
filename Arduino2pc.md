@@ -72,6 +72,8 @@ https://github.com/bluemooninc/smartcar
 
 ![smartcar_download](https://user-images.githubusercontent.com/1677443/27968828-99df83e2-6383-11e7-825c-9fc1edf17bd2.jpg)
 
+Arduino IDE の sketch > include library > Add zip library > で smartcar/library/フォルダの中から NewPing.zip を選択します。
+
 Arduino IDE の File Open で　smartcar_1602a フォルダの中から smartcar_1602a.ino を選択します。
 Arduino IDE でコンパイルし、Arduinoへアップロードします。
 

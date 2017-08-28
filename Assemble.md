@@ -39,7 +39,10 @@ SDAはシリアルデータで、SCLはシリアルクロックを意味しま�
 
 ## Arduino と L298N を接続
 
-Arduino と モータードライバを接続します。Digital I/O の2,3,4,5 を使用します。
+まず、回路図の仕様を理解します。
+https://analogicintelligence.blogspot.jp/2016/09/l298n-dual-h-bridge-motor-controller.html
+
+外部電源に5V〜12Vのモーター駆動。回路電源に5Vの２系統の入力が必要です。回路制御は Arduino と モータードライバをジャンパー接続します。Digital I/O の2,3,4,5 をL298Nの1,2,3,4に接続します。
 
 ![shieldv5](https://user-images.githubusercontent.com/1677443/27715094-d764dd6c-5d6f-11e7-9e71-79e0317ad9d4.jpg)
 

@@ -16,8 +16,7 @@
 
 ## モータードライバーと RaspberryPiの接合
 
-L298Nという名称のモータードライバーを RaspberryPi に接合します。正式名称は、 L298N Dual H-Bridge Motor Controller module です。
-２つのDCモーターを駆動させるパワーがあります。
+L298Nという名称のモータードライバーを RaspberryPi に接合します。正式名称は、 L298N Dual H-Bridge Motor Controller module です。２つのDCモーターをコントロールします。Arduinoからは 5v VCC と GND に接続します。写真はミスで12V側に接続してますが動く個体と動かない個体があります。特徴としては5Vに繋がないと電圧不足でLEDが点灯しません。
 
 ![L298N](https://user-images.githubusercontent.com/1677443/27649424-af257f86-5c6c-11e7-86e6-1140092cafb3.jpg)
 
@@ -50,7 +49,7 @@ IN2 - OUT1側が負極、OUT2側が正極になる
 IN3 - OUT3側が正極、OUT4側が負極になる
 IN4 - OUT3側が負極、OUT4側が正極になる
 
-![arduino298n](https://user-images.githubusercontent.com/1677443/27650762-e9a0a56a-5c70-11e7-8af8-eb436b8928af.jpg)
+
 
 ## 1602A と Arduino を接続
 

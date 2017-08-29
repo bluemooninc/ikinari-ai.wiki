@@ -16,7 +16,7 @@ https://analogicintelligence.blogspot.jp/2016/09/l298n-dual-h-bridge-motor-contr
 
 外部電源に5V〜12Vのモーター駆動。回路電源に5Vの合わせて２系統の電力が必要です。12V側には100円均一等で手に入る単三乾電池２本で500mAの出力のあるUSBモバイルバッテリーから+,-を接合します。5V側はArduinoSensor Shield V5.0 のVCC,GNDを接続します。
 
-
+![l298n](https://user-images.githubusercontent.com/1677443/29832828-70c4a92c-8d24-11e7-8ff1-57343227d09c.jpg)
 
 回路制御は Arduino と モータードライバをジャンパー接続します。Digital I/O の2,3,4,5 をL298Nの1,2,3,4に接続します。
 

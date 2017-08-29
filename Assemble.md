@@ -1,31 +1,3 @@
-## Arduino と Raspberry Pi を接合
-
-１：ストローを３Cmの長さに４本切り、Arduinoの４つの穴にねじ込みます。
-
-![3cmstrow](https://user-images.githubusercontent.com/1677443/27649925-3d2c9868-5c6e-11e7-9827-43c23d2c1ad5.jpg)
-
-２：４つの足が水平になる様に長さを調整し、はみ出た分はハサミでカットします。
-
-![arduino3cm](https://user-images.githubusercontent.com/1677443/27649793-cb9e3f62-5c6d-11e7-8631-859e557cb031.jpg)
-
-３：グルーガンを温めて４本のストローの芯の中に流し込み少し溢れた状態にしてRaspberryPiに密着させます。この時、ストローの半円がRaspberryPiに乗る状態がちょうど良いです。
-
-![足の接着](https://user-images.githubusercontent.com/1677443/27603531-55e3b2dc-5bb1-11e7-8958-a417e9291367.jpg)
-
-４：Arduino側もグルーガンでストローの頭に盛り上げて蓋をします。冷えて固まるまで押し付けます。完全に接着出来たら動かしてもゆらゆらしない事を確認します。失敗したらグルーを手で剥がして再度接着した方が綺麗に付きます。
-
-## モータードライバーと RaspberryPiの接合
-
-L298Nという名称のモータードライバーを RaspberryPi に接合します。正式名称は、 L298N Dual H-Bridge Motor Controller module です。２つのDCモーターをコントロールします。Arduinoからは 5v VCC と GND に接続します。写真はミスで12V側に接続してますが動く個体と動かない個体があります。特徴としては5Vに繋がないと電圧不足でLEDが点灯しません。
-
-![L298N](https://user-images.githubusercontent.com/1677443/27649424-af257f86-5c6c-11e7-86e6-1140092cafb3.jpg)
-
-## モータードライバーと Arduinoの接合
-
-表に返して今度は Arduino と接合します。
-
-![l298arduino](https://user-images.githubusercontent.com/1677443/27649619-3f3df616-5c6d-11e7-97f7-a2a1f7aa2d52.jpg)
-
 ## LCD と Raspberry Pi の接続
 
 LCD は 1602A という型番の LCD を i2C シリアル通信で Raspberry Pi と接続します。PIN配列の2（V）,3(SDA),5(SCL),9(G)を使用します。
@@ -103,3 +75,31 @@ USBウェブカメラに、超音波センサー(HS-SR04)、LCDディスプレ�
 Raspberry Pi 側に WebCam, WiFi を接続して、大容量リチウムイオンバッテリー（同時出力3.0A以上）を Arduino, Raspberry Pi の電源接続します。ikinari-ai 講習用のSDカードが Raspberry Pi にセットされていれば、電源ONでOSが立ち上がり、画面キャプチャー、画像解析、音声合成出力、Arduino制御の一連のプログラム自動実行されます。
 
 ![usbpower](https://user-images.githubusercontent.com/1677443/27749110-1a40798c-5e0d-11e7-9528-b25e5dbe28c1.jpg)
+
+## Arduino と Raspberry Pi を固定
+
+１：ストローを３Cmの長さに４本切り、Arduinoの４つの穴にねじ込みます。
+
+![3cmstrow](https://user-images.githubusercontent.com/1677443/27649925-3d2c9868-5c6e-11e7-9827-43c23d2c1ad5.jpg)
+
+２：４つの足が水平になる様に長さを調整し、はみ出た分はハサミでカットします。
+
+![arduino3cm](https://user-images.githubusercontent.com/1677443/27649793-cb9e3f62-5c6d-11e7-8631-859e557cb031.jpg)
+
+３：グルーガンを温めて４本のストローの芯の中に流し込み少し溢れた状態にしてRaspberryPiに密着させます。この時、ストローの半円がRaspberryPiに乗る状態がちょうど良いです。
+
+![足の接着](https://user-images.githubusercontent.com/1677443/27603531-55e3b2dc-5bb1-11e7-8958-a417e9291367.jpg)
+
+４：Arduino側もグルーガンでストローの頭に盛り上げて蓋をします。冷えて固まるまで押し付けます。完全に接着出来たら動かしてもゆらゆらしない事を確認します。失敗したらグルーを手で剥がして再度接着した方が綺麗に付きます。
+
+## モータードライバーと RaspberryPiの固定
+
+L298Nという名称のモータードライバーを RaspberryPi に接合します。正式名称は、 L298N Dual H-Bridge Motor Controller module です。２つのDCモーターをコントロールします。Arduinoからは 5v VCC と GND に接続します。写真はミスで12V側に接続してますが動く個体と動かない個体があります。特徴としては5Vに繋がないと電圧不足でLEDが点灯しません。
+
+![L298N](https://user-images.githubusercontent.com/1677443/27649424-af257f86-5c6c-11e7-86e6-1140092cafb3.jpg)
+
+## モータードライバーと Arduinoの固定
+
+表に返して今度は Arduino と接合します。
+
+![l298arduino](https://user-images.githubusercontent.com/1677443/27649619-3f3df616-5c6d-11e7-97f7-a2a1f7aa2d52.jpg)

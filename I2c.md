@@ -8,6 +8,6 @@ password: raspberry
 >cd
 >sudo i2cdetect -y 1
 >cd ikinari-ai
->python lcd.py Hello World!
+>python lcd.py Hello-World!
 ```
 

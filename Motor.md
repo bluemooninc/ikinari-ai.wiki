@@ -8,7 +8,7 @@ Arduino IDEのデバッグウィンドウを開いて待機・Raspberry Pi に S
 >python i2c.py stop  ## モーター駆動停止
 ```
 
-## エラーが出る時は
+## i2c デバイスの確認
 
 まずは、正しく結線されているかジャンパーピンを確認します。
 以下、i2cdetect というコマンドを使うと、Raspberry Pi 常に接続されたデバイスが認識されている事を確認できます。
@@ -41,4 +41,14 @@ i2cset -y 1 0x04 0x00 0x0c
 ## Arduino(0X04)に[15]を送信する
 i2cset -y 1 0x04 0x00 0x0f
 
+```
+## python でコマンドを送る
+
+```
+import i2c
+## コマンドを送る
+i2c.move_survo(9)
+## ステータスを得る
+ret = i2c.get_status()
+print ret
 ```

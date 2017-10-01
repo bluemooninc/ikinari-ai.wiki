@@ -36,4 +36,6 @@ i2cset でArduino のsurvoモーターを駆動されてみましょう。
 ```
 ## Arduino(0X04)に[9]を送信する
 i2cset -y 1 0x04 0x00 0x09
+## Arduino(0X04)に[12]を送信する
+i2cset -y 1 0x04 0x00 0x14
 ```

@@ -1,13 +1,39 @@
 # i2c通信でHello World
 
-Raspberry Pi に SSHで入って LCD の接続チェックを行う。
+## Raspberry Pi の設定
 
+以下にて、設定画面を起動して、オプションより I2C Interface を有効化します。
+
+```
+sudo raspi-config
+```
+
+## デバイスの認識
+
+Raspberry Pi に SSHで入って接続されたデバイスが検出されるかチェック。
+（検出されない場合は、デバイスとの結線を確認し、デバイスの電源をOFF/ONして再度確認。）
+本講座では、 04 : Arduino , 3f : 1602A LCD が検出されます。
 ```
 >ssh pi@192.168.33.10
 password: raspberry
->cd
->sudo i2cdetect -y 1
->cd ikinari-ai
->python lcd.py Hello-World!
+pi@raspberrypi:~ $ sudo i2cdetect -y 1
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00:          -- 04 -- -- -- -- -- -- -- -- -- -- --
+10: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+20: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- 3f
+40: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+50: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+60: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+70: -- -- -- -- -- -- -- --
 ```
 
+## Python からLCDへコマンドを送る
+
+lcdに文字を送って表示するテストを実行します。
+
+```
+>cd ~/.src/ikinari-ai
+>python lcd.py Hello-World!
+
+```

@@ -33,7 +33,7 @@ pi@raspberrypi:~ $ sudo i2cdetect -y 1
 lcdに文字を送って表示するテストを実行します。
 
 ```
->cd ~/.src/ikinari-ai
+>cd ~/src/ikinari-ai
 >python lcd.py Hello-World!
 
 ```

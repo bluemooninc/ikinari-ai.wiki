@@ -30,10 +30,12 @@ pi@raspberrypi:~ $ sudo i2cdetect -y 1
 
 ## Python からLCDへコマンドを送る
 
-lcdに文字を送って表示するテストを実行します。
+初期化とキャラクタ表示
 
 ```
->cd ~/src/ikinari-ai
->python lcd.py Hello-World!
-
+## 初期化
+sudo i2cset -y 1 0x3f 0 0x38 0x39 0x14 0x70 0x5f 0x6a i
+sudo i2cset -y 1 0x3f 0 0x38 0x0d 0x01 i
+## 画面クリア
+sudo i2cset -y 1 0x3f 0 0x01
 ```

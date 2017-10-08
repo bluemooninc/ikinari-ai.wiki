@@ -29,10 +29,10 @@ pi@raspberrypi:~/$ i2cdetect -y 1
 70: -- -- -- -- -- -- -- --
 ```
 
-## i2c-tools を使う
+## i2cset コマンドを使う
 
-i2c-tools をコマンドラインから実行して、i2cデバイスに送信・受信を行うことができます。
-i2cset でArduino のsurvoモーターを駆動されてみましょう。
+i2cset をコマンドラインから実行して、i2cデバイスに送信・受信を行うことができます。
+i2cset で Arduino のsurvoモーターを駆動されてみましょう。
 ```
 ## Arduino(0X04)に[9]を送信する
 i2cset -y 1 0x04 0x00 0x09
@@ -42,7 +42,39 @@ i2cset -y 1 0x04 0x00 0x0c
 i2cset -y 1 0x04 0x00 0x0f
 
 ```
+
 ## python でコマンドを送る
+
+smbus ライブラリを使用して、Arduinoにコマンドを送りArduinoからデータを取得するサンプルを実行してみます。
+```
+import threading
+import smbus
+import time
+
+I2C_ADDRESS = 0x04    ## Arduino Slave Device ADDRESS
+bus = smbus.SMBus(1)  ## Use Raspberry Pi SMBus
+WAIT_TIME = 0.2       ## Time to sleep between the signale
+
+def loop():
+    ## Send Byte Data as a command
+    bus.write_byte(I2C_ADDRESS, 0xFF)
+    ## Time constant
+    time.sleep(WAIT_TIME)
+    ## Send Request for get data from Arduino
+    value=bus.read_byte(I2C_ADDRESS)
+    print "Return: "+str(value)
+    t=threading.Timer(WAIT_TIME, loop)
+    t.start()
+
+t=threading.Thread(target=loop)
+t.start()
+```
+
+WAIT_TIME はシグナルをやりとりする間隔で、短いほど沢山処理できますが途中で処理が被ると エラーが発生します。エラーが出ないように間隔をとるとベストタイイングの秒数が計測できます。
+
+```
+IOError: [Errno 5] Input/output error
+```
 
 ```
 import i2c

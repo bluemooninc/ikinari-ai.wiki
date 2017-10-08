@@ -46,6 +46,8 @@ i2cset -y 1 0x04 0x00 0x0f
 ## python でコマンドを送る
 
 smbus ライブラリを使用して、Arduinoにコマンドを送りArduinoからデータを取得するサンプルを実行してみます。
+
+(test_i2c.py)
 ```
 import threading
 import smbus

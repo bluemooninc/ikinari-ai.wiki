@@ -146,7 +146,9 @@ def Input_2(channel):
     t1 = time.time()
     while True:
         sw_status = GPIO.input(BUTTON_2)
-        if sw_status == 0:
+        ## It will come 0 when pushing down. After release that will be 1.
+        if sw_status == 1:
+            ## Time check for released push button
             if time.time() - t1 > 3:
                 print("Long button")
                 message("Shutdown Now!")

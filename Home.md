@@ -17,14 +17,6 @@
 
 [Facebook公開グループも自由参加](https://www.facebook.com/groups/505688313107873/)で入会できます。
 
-## ワークショップ 開催履歴
-
-[2017/6/18](https://study-ai.doorkeeper.jp/events/60484)
-
-[2017/7/23](https://study-ai.doorkeeper.jp/events/61818)
-
-[2017/8/27](https://study-ai.doorkeeper.jp/events/63232)
-
 ## 目次
 
 ０：[QA](Qa)
@@ -61,3 +53,10 @@
 
 １６：[今後のビジョン](Vision)
 
+## ワークショップ 開催履歴
+
+[2017/6/18](https://study-ai.doorkeeper.jp/events/60484)
+
+[2017/7/23](https://study-ai.doorkeeper.jp/events/61818)
+
+[2017/8/27](https://study-ai.doorkeeper.jp/events/63232)

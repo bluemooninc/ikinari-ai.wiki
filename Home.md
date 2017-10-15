@@ -2,6 +2,7 @@
 
 これはオープンソースでロボットを製作する事によって基礎技術を学ぶプロジェクトです。このプロジェクトを通して以下の技術が学べます。
 
+```
  1:Raspberry Pi と Arduino をI2C通信で接続し制御する技術。
  2:Raspberry Pi と 1602AシリアルモニタをI2C通信で接続し制御する技術。
  3:シングルDCモーターをTIP120トランジスタとダイオードで接続し制御する技術。
@@ -10,6 +11,7 @@
  6:HC-SR04超音波センサーを接続し制御する技術。
  7:USB Webカメラを接続し画像キャプチャーする技術。
  8:リアルタイムで顔画像をキャプチャーし、顔の表情を分析する技術。（Keras, TensorFlow and OpenCV2)
+```
 
 いきなりAIは、RaspberryPi, Arduino を使用してAIロボットを組み立てるプロジェクトです。2017年より月一回のワークショップを開催しています。
 
@@ -20,6 +22,8 @@
 [2017/6/18](https://study-ai.doorkeeper.jp/events/60484)
 
 [2017/7/23](https://study-ai.doorkeeper.jp/events/61818)
+
+[2017/8/27](https://study-ai.doorkeeper.jp/events/63232)
 
 ## 目次
 
